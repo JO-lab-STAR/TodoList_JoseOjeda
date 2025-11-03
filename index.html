@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <title>Todo List - José Ojeda</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Lista de Tareas</h1>
+
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Agregar nueva tarea..." />
+            <button id="addBtn">Agregar</button>
+        </div>
+
+        <div class="summary">
+            <p>Total tareas: <span id="totalTasks">0</span></p>
+            <p>Tareas realizadas: <span id="completedTasks">0</span></p>
+        </div>
+
+        <ul id="taskList" class="task-list"></ul>
+    </div>
+
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>
